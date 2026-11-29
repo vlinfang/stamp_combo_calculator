@@ -48,7 +48,6 @@ def find_coin_combinations(target_dollars):
     
     return valid_combinations, closest_total / 100, simplified_combo
 
-# Example: Target is $0.27
 target = float(input("Target value is: $"))
 all_combos, best_total, best_combo = find_coin_combinations(target)
 
